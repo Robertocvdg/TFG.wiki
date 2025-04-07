@@ -14,7 +14,7 @@ https://www.usdigital.com/products/encoders/incremental/kit/e4t/
 ***
 
 ## Rueda Derecha
-**_`EL ENCODER DERECHO HAY QUE PONERLE UN PULL-UP`_**
+* EL ENCODER IZQUIERDO FUNCIONA, AMARILLO B 20, AZUL A 21
 * El encoder de la rueda derecha llega como máximo a 2.70V
 * Cuando va hacia adelante, el pin A (Azul) se pone HIGH antes que el pin B (Amarillo)
 

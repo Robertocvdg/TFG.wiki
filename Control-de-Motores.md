@@ -16,3 +16,12 @@ https://www.youtube.com/watch?v=IjEfjlvMEic
 * M2B - Hacia Delante  //////    12V -> 2.15A - 2.25A M2A
 * M2A - Hacia Atrás    //////  12V -> 2.6A - 2.7A M2A
 
+***
+
+
+# Conexiones
+### Rueda derecha 
+
+* DIR1 -> pin 8
+
+* PWM1 -> pin 9

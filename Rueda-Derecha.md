@@ -6,7 +6,7 @@
 * Una vuelta equivale a **105325 ticks**
 
 ***
-## Encoder
+### Encoder
 
 ![image](https://github.com/user-attachments/assets/de330a82-e0ff-45f2-8cb1-7e00370068ea)
 
@@ -32,16 +32,16 @@ Ticks: 105690    -------  Vueltas: 1
 
 Una vuelta completa de la rueda de oruga equivale aproximadamente a 
 
-**105325 ticks**
+## **105325 ticks**
 
 ***
 
 
-##  Adelante 
+###  Adelante 
 
 ![image](https://github.com/user-attachments/assets/07cbedd1-ce1c-43c2-b061-87282a30c5c7) 
 
-## Atrás
+### Atrás
 
 ![image](https://github.com/user-attachments/assets/6538a512-f643-4ca4-b16a-bbc80cb312cf)
 

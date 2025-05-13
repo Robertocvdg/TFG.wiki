@@ -1,4 +1,4 @@
-## Rueda Izquierda
+# Rueda Izquierda
 * EL ENCODER IZQUIERDO FUNCIONA, AMARILLO B 20, AZUL A 21
 * El encoder de la rueda derecha llega como máximo a 5V
 * Cuando va hacia adelante, el pin B (Amarillo) se pone HIGH antes que el A (Azul)
@@ -115,11 +115,11 @@ Una vuelta completa de la rueda de oruga equivale aproximadamente a
 
 ***
 
-###  Adelante 
+#  Adelante 
 
 ![Encoder Izquierda Adelante](https://github.com/user-attachments/assets/7f00a7b8-c173-4a73-a5fa-ed8fe98cf33d)
 
-### Atrás
+# Atrás
 
 ![Encoder Izquierda Atras](https://github.com/user-attachments/assets/579af3b7-cb6d-4d45-8d83-bdd4b652236e)
 

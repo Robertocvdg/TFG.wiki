@@ -25,3 +25,7 @@ https://www.youtube.com/watch?v=IjEfjlvMEic
 * DIR1 -> pin 8
 
 * PWM1 -> pin 9
+
+* DIR2 -> pin 11
+
+* PWM2 -> pin 12

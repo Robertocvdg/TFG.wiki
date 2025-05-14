@@ -1,5 +1,5 @@
 # Rueda Derecha
-* EL ENCODER IZQUIERDO FUNCIONA, AMARILLO B 2, AZUL A 3
+* EL ENCODER IZQUIERDO FUNCIONA, AMARILLO B 3, AZUL A 2
 * El encoder de la rueda derecha llega como máximo a 2.70V
 * Cuando va hacia adelante, el pin A (Azul) se pone HIGH antes que el pin B (Amarillo)
 * Mide **86,5 cm**

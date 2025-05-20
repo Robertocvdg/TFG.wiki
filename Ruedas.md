@@ -30,4 +30,8 @@ Promedio:
 ### _**​**_
  
 ***
+## RUEDA DENTADA
 
+### 12 Dientes
+
+***

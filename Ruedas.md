@@ -25,6 +25,7 @@ Promedio:
 ≈
 86.5
  cm
+
 84 eslabones×1.03 cm≈ 
 ### _**86.5 cm**_
 ### _**​**_
